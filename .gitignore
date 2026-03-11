@@ -1,0 +1,27 @@
+# Node.js
+node_modules/
+dist/
+.npm/
+.eslintcache
+
+# Angular
+.angular/
+.browserslistrc
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.doccache
+
+# IDE - VS Code
+.vscode/
+
+# IDE - Visual Studio
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
